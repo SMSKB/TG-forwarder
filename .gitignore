@@ -1,0 +1,8 @@
+# Python cache
+__pycache__/
+
+# Local environment variables
+.env
+
+# Telethon session file
+*.session
